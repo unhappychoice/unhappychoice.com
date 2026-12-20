@@ -522,13 +522,13 @@
     "commit_count": 0
   },
   {
-    "type": "PullRequestEvent",
-    "created_at": "2026-12-19T02:14:05Z",
-    "action": "merged",
-    "ref": null,
+    "type": "PushEvent",
+    "created_at": "2026-12-19T02:14:06Z",
+    "action": null,
+    "ref": "refs/heads/master",
     "ref_type": null,
     "pr_title": null,
-    "pr_number": 557,
+    "pr_number": null,
     "pr_merged": null,
     "pr_url": null,
     "issue_title": null,
