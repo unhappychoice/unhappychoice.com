@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T19:52:43Z",
+  "generated_at": "2026-12-29T02:43:27Z",
   "total_repos": 53,
-  "total_stars": 8321,
+  "total_stars": 8320,
   "total_forks": 289,
   "archived_count": 11,
   "languages": [
@@ -54,7 +54,7 @@
     {
       "owner": "unhappychoice",
       "repo_count": 41,
-      "stars": 7993
+      "stars": 7992
     },
     {
       "owner": "circleci-tools",
